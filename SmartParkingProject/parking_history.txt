@@ -1,0 +1,8 @@
+=== SMART CITY PARKING RECEIPT ===
+Vehicle No   : KA 01 E8353
+Vehicle Type : Two-Wheeler
+Entry Time   : 09:14 pm
+Duration     : 1 Hour(s)
+Total Amount : Rs. 20.0
+==================================
+
